@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="264" viewBox="0 0 640 264" role="img">
+<title>Order evaluation</title><desc>Ten confirmed orders leave one light in stock. Twelve was only a price question.</desc>
+<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#0b2936"/><stop offset="1" stop-color="#07111f"/></linearGradient></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="640" height="264" fill="url(#night)" rx="20"/>
+<text x="34" y="46" fill="#60f3db" font-weight="700" font-size="23" letter-spacing="1.5">01  /  ORDER EVALUATION</text>
+<path d="M584 49l20 -20m-18 0h18v18" stroke="#60f3db" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="110" fill="#f2f8fc" font-weight="600" font-size="36" >“We’ll take 10.</text><text x="286" y="110" fill="#a1bed0" font-weight="400" font-size="36" >What about 12?”</text>
+<rect x="35" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="87" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="139" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="191" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="243" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="295" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="347" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="399" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="451" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="503" y="146" width="46" height="34" fill="#60f3db" rx="6"/><rect x="555" y="146" width="46" height="34" fill="#244858" rx="6"/>
+<text x="34" y="230" fill="#f2f8fc" font-weight="600" font-size="27" >10 confirmed</text><text x="606" y="230" fill="#a1bed0" font-weight="400" font-size="25" text-anchor="end">1 remaining</text>
+</g></svg>

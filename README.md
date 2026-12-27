@@ -1,29 +1,29 @@
+[![XFiction — Once fiction. Now reality.](assets/portal.svg)](https://xfiction-lab.shigis.chatgpt.site/)
+
 # Sigitas Pečiukaitis
 
-**GenAI & Automation Engineer** · Vilnius, Lithuania
+**GenAI & Automation Engineer** · Vilnius, Lithuania · [XFiction](https://xfiction-lab.shigis.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/sigitaspeciukaitis/)
 
-I take AI systems from the first process map through API design, implementation and testing. One question shapes how I build them. **When should an agent act, and when should it ask a person?**
+I build AI systems that know when to act, when to ask, and when to stop. I take them from the first process map through architecture, implementation, evaluation and integration.
 
-[XFiction](https://xfiction-lab.shigis.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/sigitaspeciukaitis/)
+![Tools I work with — Python, FastAPI, n8n, SQLite and Odoo](assets/stack.svg)
 
-## Would you flag a shortage?
+## Four decisions you can test
 
-> We’ll take 10 either way. Could we get 12 for the same price?
+| [![Order evaluation · 10 confirmed, 1 remaining](assets/orders.svg)](https://xfiction-lab.shigis.chatgpt.site/#orders) | [![Invoice approval · bank details changed](assets/invoice.svg)](https://xfiction-lab.shigis.chatgpt.site/#invoice) |
+| :---: | :---: |
+| [Live demo](https://xfiction-lab.shigis.chatgpt.site/#orders) · [Code](https://github.com/Shigiss/llm-evaluation-lab) · [Tests](https://github.com/Shigiss/llm-evaluation-lab/actions/workflows/tests.yml) | [Live demo](https://xfiction-lab.shigis.chatgpt.site/#invoice) · [Code](https://github.com/Shigiss/agentic-invoice-pipeline) · [Tests](https://github.com/Shigiss/agentic-invoice-pipeline/actions/workflows/tests.yml) |
 
-You have 11 in stock. The customer ordered 10. They only asked about the price of 12. If the agent treats the last number as the order, it flags a shortage that doesn’t exist.
+| [![Offline sync · uncertain finish time](assets/offline.svg)](https://xfiction-lab.shigis.chatgpt.site/#reports) | [![Evidence-based RAG · same score, different answer](assets/search.svg)](https://xfiction-lab.shigis.chatgpt.site/#search) |
+| :---: | :---: |
+| [Live demo](https://xfiction-lab.shigis.chatgpt.site/#reports) · [Code](https://github.com/Shigiss/offline-sync-engine) · [Tests](https://github.com/Shigiss/offline-sync-engine/actions/workflows/tests.yml) | [Live demo](https://xfiction-lab.shigis.chatgpt.site/#search) · [Code](https://github.com/Shigiss/evidence-based-rag) · [Tests](https://github.com/Shigiss/evidence-based-rag/actions/workflows/tests.yml) |
 
-I built a rental assistant that ties each quantity to the customer’s exact words. In **40 simulated order histories**, it chose the right next step **39 times** and caught **11 of 12** stock shortages.
+The demos use fictional data. Each repository contains a standalone Python example, an architecture diagram and tests. Run `python demo.py` from any project root with Python 3.11+. The default runs work offline.
 
-[Try the same order with different stock levels →](https://xfiction-lab.shigis.chatgpt.site/#orders)
+## The shortage two readers missed
 
-## Three more systems you can test
+Both readings of a Lithuanian order agreed on three units. The number detector they shared missed the word *trimis*. The system sent the order to review without flagging that only two units were available.
 
-| Demo | What to try |
-| --- | --- |
-| [Invoice review for Odoo](https://xfiction-lab.shigis.chatgpt.site/#invoice) | Approve an invoice after the supplier’s bank details change. A final check blocks the draft. |
-| [Offline repair reports](https://xfiction-lab.shigis.chatgpt.site/#reports) | Increase the device’s clock error until the system can no longer tell whether work finished before a hold. |
-| [Semantic search](https://xfiction-lab.shigis.chatgpt.site/#search) | Pick a question and compare the top MiniLM match with the source text. Does it actually answer the question? |
+The earlier prototype chose the right next step in **39 of 40 simulated order histories** and found **11 of 12 shortages**. The public lab reproduces the failure with a new example and includes a separate 20-case evaluation.
 
-These demos use fictional data. The order demo uses preset interpretations, and the search demo uses precomputed embeddings.
-
-**Tools I work with** · Python, FastAPI, SQLite, n8n, Odoo, Qwen and MiniLM.
+[Read the failure analysis](https://github.com/Shigiss/llm-evaluation-lab/blob/main/FINDINGS.md) · [Inspect the regression test](https://github.com/Shigiss/llm-evaluation-lab/blob/main/tests/test_orders.py) · [Compare local models](https://github.com/Shigiss/llm-evaluation-lab#compare-local-language-models)
