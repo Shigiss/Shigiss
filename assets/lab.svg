@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="168" viewBox="0 0 1240 168" role="img">
+<title>Try to break my AI. Open the XFiction Agent Lab in English or Lithuanian.</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#081e2b"/><stop offset=".6" stop-color="#0b3140"/><stop offset="1" stop-color="#06202c"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#5cf4dd" stop-opacity="0"/><stop offset=".54" stop-color="#5cf4dd"/><stop offset=".8" stop-color="#ffce87"/><stop offset="1" stop-color="#5cf4dd" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#3fffe1" stop-opacity=".5"/><stop offset="1" stop-color="#0a3540" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1240" height="168" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1240" height="168" fill="url(#bg)"/>
+<ellipse cx="872" cy="84" rx="190" ry="130" fill="url(#halo)"/>
+<g fill="none" stroke="url(#beam)" stroke-width="1.25" opacity=".75">
+<path d="M600 238C737 238 767 84 872 84S1030 -112 1130 -112"/>
+<path d="M600 227C737 227 767 84 872 84S1030 -98 1130 -98"/>
+<path d="M600 216C737 216 767 84 872 84S1030 -84 1130 -84"/>
+<path d="M600 205C737 205 767 84 872 84S1030 -70 1130 -70"/>
+<path d="M600 194C737 194 767 84 872 84S1030 -56 1130 -56"/>
+<path d="M600 183C737 183 767 84 872 84S1030 -42 1130 -42"/>
+<path d="M600 172C737 172 767 84 872 84S1030 -28 1130 -28"/>
+<path d="M600 161C737 161 767 84 872 84S1030 -14 1130 -14"/>
+<path d="M600 150C737 150 767 84 872 84S1030 0 1130 0"/>
+<path d="M600 139C737 139 767 84 872 84S1030 14 1130 14"/>
+<path d="M600 128C737 128 767 84 872 84S1030 28 1130 28"/>
+<path d="M600 117C737 117 767 84 872 84S1030 42 1130 42"/>
+<path d="M600 106C737 106 767 84 872 84S1030 56 1130 56"/>
+<path d="M600 95C737 95 767 84 872 84S1030 70 1130 70"/>
+<path d="M600 84C737 84 767 84 872 84S1030 84 1130 84"/>
+<path d="M600 73C737 73 767 84 872 84S1030 98 1130 98"/>
+<path d="M600 62C737 62 767 84 872 84S1030 112 1130 112"/>
+<path d="M600 51C737 51 767 84 872 84S1030 126 1130 126"/>
+<path d="M600 40C737 40 767 84 872 84S1030 140 1130 140"/>
+<path d="M600 29C737 29 767 84 872 84S1030 154 1130 154"/>
+<path d="M600 18C737 18 767 84 872 84S1030 168 1130 168"/>
+<path d="M600 7C737 7 767 84 872 84S1030 182 1130 182"/>
+<path d="M600 -4C737 -4 767 84 872 84S1030 196 1130 196"/>
+<path d="M600 -15C737 -15 767 84 872 84S1030 210 1130 210"/>
+<path d="M600 -26C737 -26 767 84 872 84S1030 224 1130 224"/>
+<path d="M600 -37C737 -37 767 84 872 84S1030 238 1130 238"/>
+<path d="M600 -48C737 -48 767 84 872 84S1030 252 1130 252"/>
+<path d="M600 -59C737 -59 767 84 872 84S1030 266 1130 266"/>
+<path d="M600 -70C737 -70 767 84 872 84S1030 280 1130 280"/>
+</g>
+<path d="M872 25Q875 81 920 84Q875 87 872 143Q869 87 824 84Q869 81 872 25" fill="#ecffff"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+<text x="50" y="53" font-size="24" letter-spacing="3.2" fill="#5cf4dd">XFICTION AGENT LAB &#160; / &#160; EN + LT</text>
+<text x="47" y="124" font-size="64" letter-spacing="-2.6" fill="#f3fbff">Try to break my AI.</text>
+</g>
+<circle cx="1149" cy="84" r="52" fill="#5cf4dd"/>
+<path d="M1128 105l42-42m-37 0h37v37" stroke="#041d29" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="none"/>
+</g></svg>
